@@ -305,5 +305,4 @@ print(f"Estimated quality score: {predicted_quality:.2f}")
 
 # Dataset source: UCI Machine Learning Repository - Wine Quality Dataset
 # https://archive.ics.uci.edu/dataset/186/wine+quality
-# Original research: Cortez et al. (2009), Decision Support Systems, 47(4), 547-553.
 # https://doi.org/10.1016/j.dss.2009.05.016
